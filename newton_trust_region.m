@@ -18,7 +18,7 @@ for n = 1:nmax
     d = fx/fdx;
     x_new = x - d;
     fx_new = f(x_new);
-    while abs(fx_new) < abs(fx)
+    while abs(fx_new) == abs(fx)
         d = d / 2;
         x_new = x - d;
         fx_new = f(x_new);
@@ -28,7 +28,7 @@ for n = 1:nmax
         end
     end
     x = x_new;
-    fx = fx_old;
+    fx = fx_older;
     if display 
        fprintf('%4d %23.15e %23.15e\n', n, x, fx), end
     if abs(d) <= xtol || abs(fx) <= ftol
