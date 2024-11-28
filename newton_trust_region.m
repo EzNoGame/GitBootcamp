@@ -29,7 +29,7 @@ for n = 1:nmax
     end
     x = x_new;
     fx = fx_older;
-    if display 
+    if display_more 
        fprintf('%4d %23.15e %23.15e\n', n, x, fx), end
     if abs(d) <= xtol || abs(fx) <= ftol
        r = x;
