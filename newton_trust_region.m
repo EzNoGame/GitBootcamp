@@ -18,7 +18,7 @@ for n = 1:nmax
     d = fx/fdx;
     x_new = x - d;
     fx_new = f(x_new);
-    while abs(fx_new) >= abs(fx)
+    while abs(fx_new) < abs(fx)
         d = d / 2;
         x_new = x - d;
         fx_new = f(x_new);
